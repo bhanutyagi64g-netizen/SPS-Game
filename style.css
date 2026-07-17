@@ -2,7 +2,16 @@
   margin: 0;
   padding: 0;
   text-align: center;
-  background-color: powderblue
+  
+
+ 
+}
+
+
+   body {
+    min-height: 100vh;
+    background: url("./images/image.png") center center no-repeat;
+    background-size: cover;
 }
 
 h1 {
@@ -48,6 +57,7 @@ img {
   font-size: 2rem;
   margin-top: 3rem;
   gap: 5rem;
+  color:black;
 }
 
 #user-score,
